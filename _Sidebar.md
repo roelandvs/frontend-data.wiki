@@ -12,7 +12,7 @@
 ## Leerpunten
 * **[OpenCage Geocoding API](https://github.com/roelandvs/frontend-data/wiki/OpenCage-Geocoding-API)**
 * **[console.save](https://github.com/roelandvs/frontend-data/wiki/console.save)**
-* **[Verbetering JS kennis]()**
+* **[Verbetering JS kennis](https://github.com/roelandvs/frontend-data/wiki/Verbetering-JS-kennis)**
 * **[D3 kennis (Coming soon)]()**
 
 ## Onderzoek
