@@ -16,3 +16,62 @@ Een `immutable` object is een object dat na creatie niet meer aangepast kan word
 <br>
 
 ## Hoe pas ik dit toe?
+### Pure Functions
+In mijn functies pas ik alleen waardes aan waarmee de functies worden aangeroepen. Ik pas dus geen externe waardes aan. Verder geven de functies altijd dezelfde waardes terug met de input waarmee ze worden aangeroepen. Voorbeeld van pure functies uit mijn code:
+```js
+getData(endpoints)
+	.then(response => makeJSON(response))
+	.then(RDWData => filterEntries(RDWData, usefullColumns))
+	.then(RDWFilteredEntries => mergeObjects(RDWFilteredEntries))
+	.then(RDWSingleObject => filterGeoLocations(RDWSingleObject))
+
+function mergeObjects(dataset) {
+	let accessDataset = dataset[0];
+	let locationDataset = dataset[1];
+
+	return accessDataset.map(entry => {
+		let locationItem = locationDataset.find(item => item.areaid === entry.areaid);
+		if (locationItem) {
+			const mergedItem = {...entry, ...locationItem};
+			return mergedItem;
+		}
+	}).filter(entry => entry !== undefined);
+};
+
+function filterGeoLocations(dataset) {
+	return dataset.map(entry => {
+		//RegEx is geschreven door Jonah Meijers
+		const geoLocation = entry.areageometryastext.match(/\d+\.\d+/g);
+		const lng = +geoLocation[0];
+		const lat = +geoLocation[1];
+
+		entry.geo = [lat, lng];
+		return entry;
+	});
+};
+```
+
+### Shared State
+Ik heb shared state vermeden door geen variabele of objecten in de global scope te hebben staan die ik in functies aanpas. Dit is alle code die buiten functies staan, en deze worden niet aangepast in een functie:
+```js
+const endpoints = [
+	"https://opendata.rdw.nl/resource/b3us-f26s.json?$limit=2000", 
+	"https://opendata.rdw.nl/resource/nsk3-v9n7.json?$limit=7000"
+];
+
+const usefullColumns = [
+	"areaid", 
+	"capacity", 
+	"disabledaccess", 
+	"areageometryastext", 
+];
+
+//geoData is data I saved locally that I received from an API
+const geoData = geoAPI;
+```
+
+### Mutable data
+Dit begrip begrijp ik niet volledig aangezien ik wel objecten aanpas in mijn code, wat ook de bedoeling is. Wel zijn alle waardes in de global scope gedefinieerd met `const` zodat deze niet aangepast kunnen worden.
+
+### Side effects
+Zoals ik ook bij het kopje pure functions heb uitgelegd gebeurd het transformeren en cleanen van de data allemaal binnen de functies en wordt dit alleen gedaan met de data waarmee de functie aangeroepen wordt.
