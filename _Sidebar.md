@@ -18,7 +18,7 @@
 ## Onderzoek
 * **[Map, Filter, Reduce](https://github.com/roelandvs/frontend-data/wiki/Function-Research)**
 * **[Looping](https://github.com/roelandvs/frontend-data/wiki/Looping)**
-* **[ParseInt]()
+* **[ParseInt](https://github.com/roelandvs/frontend-data/wiki/ParseInt)**
 
 ## Standups
 * **[Week 1]()**
