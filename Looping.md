@@ -39,7 +39,7 @@ for (answer of surveyData) {
 ```
 Bij for-of dient `answer` niet als een cijfer die loopt door het object, maar weergeeft het gelijk de waardes. Als je dus `answer` in een `console.log` stopt krijg je gelijk de waarde van de key, en niet de index. Een `for-of` loop is dus wel te gebruiken om de waardes uit een array te krijgen.
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+[Bron van for loops (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 
 ### Map
 ```js
@@ -59,3 +59,4 @@ for (kleurHex of oogKleurAntwoord) {
   }
 };
 ```
+[Bron van map informatie (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
