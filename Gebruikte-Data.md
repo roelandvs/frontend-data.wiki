@@ -1,4 +1,3 @@
-# Gebruikte Data
 In mijn concept maak ik gebruik van 2 datasets van het RDW en door het gebruik van de OpenCage Geocoder API weet ik de locatie van de parkeerplaatsen.
 
 ## Specificaties Parkeergebied (RDW)
