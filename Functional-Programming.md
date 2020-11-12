@@ -8,7 +8,10 @@ Functional Programming (FP) is het proces van coderen op basis van het gebruik v
 Shared state zijn variabelen, objecten of andere waardes die in een gedeelde scope staan, bijvoorbeeld de global scope. Dit moet je vermijden aangezien als je deze waardes aanpast met functies pas je telkens dezelfde waarde aan. Hierdoor weet je als de code leest niet precies wat een functie doet aangezien je niet kan zien welke 'versie' van de variabel in de shared scope je als input gebruikt.
 
 ### Mutable Data
+Een `immutable` object is een object dat na creatie niet meer aangepast kan worden. Dit is een centraal begrip in FP. Ik begrijp deze echter niet helemaal aangezien ik niet begrijp doe ik het object dan in de juiste vorm krijg om hem in D3 te gebruiken.
+
 ### Side Effects
+`side effects` zijn veranderingen die je functie uitvoert buiten de scope van de functie. De belangrijkste hiervan is het veranderen van variabele of objecten buiten je de meegegeven waardes waarmee de functie is aangeroepen. Ook zijn `side effects`: Loggen naar de console, een andere functie aanroepen die side effects heeft en een extern proces triggeren.
 
 <br>
 
