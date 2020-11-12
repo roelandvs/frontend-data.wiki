@@ -13,6 +13,7 @@
 * **[Opencage API]()**
 * **[console.save]()**
 * **[Verbetering JS kennis]()**
+* **[D3 kennis (Coming soon)]()**
 
 ## Onderzoek
 * **[Map, Filter, Reduce]()**
