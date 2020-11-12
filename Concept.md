@@ -25,7 +25,7 @@ Concept 1 was niet realistisch om te gaan maken. Dit kwam doordat ik niet de ben
 ### Welke plaatsen en provincies hebben het meeste rolstoel toegankelijke parkeerplaatsen?
 
 ### Schets
-<img width="800" alt="Schermafbeelding 2020-11-05 om 10 49 18" src="https://user-images.githubusercontent.com/59770136/98226108-e0da0d80-1f55-11eb-834f-11941f90b991.png">  
+<img width="1011" alt="Schermafbeelding 2020-11-12 om 21 58 21" src="https://user-images.githubusercontent.com/59770136/98995976-75ce9f00-2532-11eb-9074-a59d2339ca48.png">  
 
 Interactiviteit:
 - Je kan switches tussen het aantal parkeerplaatsen per plaatsnaam en per provincie
