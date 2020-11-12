@@ -3,9 +3,11 @@
 * **[Debriefing](https://github.com/roelandvs/frontend-data/wiki/Debriefing)**
 
 ## Proces
+* **[Concept]()**
+* **[Gebruikte data]()**
 * **[Functional Programming]()**
 * **[Cleaning the data]()**
-* **[Concept]()**
+* **[Update Pattern (Coming soon)]()**
 
 ## Leerpunten
 * **[Opencage API]()**
