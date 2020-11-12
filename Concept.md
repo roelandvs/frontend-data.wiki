@@ -1,4 +1,4 @@
-# Concept 1
+## Concept 1
 De invalshoek waar ik mij op wilde focussen is de toegankelijkheid van parkeerplaatsen voor mensen met een rolstoel. Dit leek mij interessant aangezien het mij opviel dat er slechts 90 van de 1500 parkeergebieden in de dataset [Specificaties Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s) toegankelijk waren met een rolstoel. Ik wilde daarom gaan kijken deze parkeerplaatsen gelijk verspreid waren over heel Nederland of dat er een aantal plaatsen waren die er uit sprongen.
 
 ### Welke plaatsen/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeergebieden?
@@ -19,7 +19,7 @@ Interactiviteit:
 
 <br>
 
-# Concept 2
+## Concept 2
 Concept 1 was niet realistisch om te gaan maken. Dit kwam doordat ik niet de benodigde data kon vinden voor inwoners en gemiddelde leeftijd per stad. Verder kreeg ik ook de feedback van de Volkskrant om het simpeler te houden en had ik ook moeite met D3. Hierdoor is het concept nu een versimpelde versie in een bar chart. De vraag waar ik me daarom op focus is:
 
 ### Welke plaatsen en provincies hebben het meeste rolstoel toegankelijke parkeerplaatsen?
