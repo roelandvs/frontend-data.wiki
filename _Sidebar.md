@@ -21,7 +21,7 @@
 * **[ParseInt](https://github.com/roelandvs/frontend-data/wiki/ParseInt)**
 
 ## Standups
-* **[Week 1]()**
-* **[Week 2]()**
-* **[Week 3]()**
-* **[Week 4]()**
+* **[Week 1](https://github.com/roelandvs/frontend-data/wiki/Standups-Week-1)**
+* **[Week 2](https://github.com/roelandvs/frontend-data/wiki/Standups-Week-2)**
+* **[Week 3](https://github.com/roelandvs/frontend-data/wiki/Standups-Week-3)**
+* **[Week 4](https://github.com/roelandvs/frontend-data/wiki/Standups-Week-4)**
