@@ -92,6 +92,8 @@ function mergeObjects(dataset) {
 }
 ```
 
+<br>
+
 ## Stap 3: Clean de geo locaties
 Om een API te kunnen gebruiken moeten de `areageometryastext` gefilterd worden zodat er alleen de latitude en longitude over blijven. Dit wordt gedaan door met RegEx uit de string alle cijfers en punten die elkaar opvolgen er uit te filteren. Vervolgens zet ik de string om naar cijfers door `+` te gebruiken dat op `toNumber` neerkomt. Vervolgens restructure ik de data door de twee nieuwe waardes op slaan in een entry genaam geo.
 
@@ -117,4 +119,50 @@ function filterGeoLocations(dataset) {
     disabledaccess: "0"
     geo: [51.921013802, 4.534210677]
 }
+```
+
+<br>
+
+## Stap 4: Merge dataset met data uit Geo API
+Tussen deze stappen in heb ik de data uit de API opgehaald. Dit leg ik op [deze]() pagina uit. Ik heb lang geprobeerd om de datasets te mergen op basis van de geo locaties in beide datasets. Het bleek echter dat de geo locaties die de dataset terug gaf niet exact hetzelfde waren. Hierdoor merge ik het op basis van de index, aangezien de data die ik naar API opstuurde in dezelfde volgorde stond. Ik gebruik hier `reduce` zodat ik de `index` kan gebruiken als derde argument. Hiermee zorg ik er voor dat de objecten die gemerged worden dezelfde index hebben.
+```js
+function mergeGeoData(RDWdataset, geoDataset) {
+    return RDWdataset.reduce((acc, cur, i) => {
+        const mergedItem = {...cur, ...geoDataset[i]};
+        acc.push(mergedItem);
+        return acc;
+    }, []);
+};
+```
+```js
+{
+    areageometryastext: "POINT (4.534210677 51.921013802)"
+    areaid: "599_KRZM"
+    capacity: "1700"
+    cityInfo: {
+            ISO_3166-1_alpha-2: "NL",
+            ISO_3166-1_alpha-3: "NLD",
+            _category: "transportation",
+            _type: "parking",
+            city: "Rotterdam",
+            continent: "Europe",
+            country: "Nederland",
+            country_code": "nl",
+            neighbourhood: "Kralingen-Oost",
+            parking: "P+R Kralingse Zoom",
+            political_union": "European Union",
+            postcode: "3062 SM",
+            road: "A16",
+            state: "Zuid-Holland",
+            state_code: "ZH",
+            suburb: "Kralingen-Crooswijk"
+        }
+    disabledaccess: "0"
+    geo: [51.921013802, 4.534210677]
+    geometry: {
+           lat: 51.9210241,
+           lng: 4.5341642
+        }
+}
+
 ```
