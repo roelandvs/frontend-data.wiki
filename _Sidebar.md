@@ -16,7 +16,7 @@
 * **[D3 kennis (Coming soon)]()**
 
 ## Onderzoek
-* **[Map, Filter, Reduce]()**
+* **[Map, Filter, Reduce](https://github.com/roelandvs/frontend-data/wiki/Function-Research)**
 * **[Looping]()**
 
 ## Standups
