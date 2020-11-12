@@ -10,7 +10,7 @@
 * **[Update Pattern (Coming soon)]()**
 
 ## Leerpunten
-* **[OpenCage API]()**
+* **[OpenCage Geocoding API]()**
 * **[console.save]()**
 * **[Verbetering JS kennis]()**
 * **[D3 kennis (Coming soon)]()**
