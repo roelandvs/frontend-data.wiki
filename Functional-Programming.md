@@ -6,4 +6,6 @@ Functional Programming (FP) is het proces van coderen op basis van het gebruik v
 ### Mutable Data
 ### Side Effects
 
+<br>
+
 ## Hoe pas ik dit toe?
