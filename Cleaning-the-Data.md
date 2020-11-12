@@ -91,3 +91,30 @@ function mergeObjects(dataset) {
     disabledaccess: "0"
 }
 ```
+
+## Stap 3: Clean de geo locaties
+Om een API te kunnen gebruiken moeten de `areageometryastext` gefilterd worden zodat er alleen de latitude en longitude over blijven. Dit wordt gedaan door met RegEx uit de string alle cijfers en punten die elkaar opvolgen er uit te filteren. Vervolgens zet ik de string om naar cijfers door `+` te gebruiken dat op `toNumber` neerkomt. Vervolgens restructure ik de data door de twee nieuwe waardes op slaan in een entry genaam geo.
+
+```js
+function filterGeoLocations(dataset) {
+    return dataset.map(entry => {
+        //RegEx is geschreven door Jonah Meijers
+        const geoLocation = entry.areageometryastext.match(/\d+\.\d+/g);
+        const lng = +geoLocation[0];
+        const lat = +geoLocation[1];
+
+        entry.geo = [lat, lng];
+        return entry;
+    });
+};
+```
+```js
+//dataset
+{
+    areageometryastext: "POINT (4.534210677 51.921013802)"
+    areaid: "599_KRZM"
+    capacity: "1700"
+    disabledaccess: "0"
+    geo: [51.921013802, 4.534210677]
+}
+```
