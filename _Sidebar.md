@@ -3,7 +3,7 @@
 * **[Debriefing](https://github.com/roelandvs/frontend-data/wiki/Debriefing)**
 
 ## Proces
-* **[Concept]()**
+* **[Concept](https://github.com/roelandvs/frontend-data/wiki/Concept)**
 * **[Gebruikte data](https://github.com/roelandvs/frontend-data/wiki/Gebruikte-Data)**
 * **[Functional Programming]()**
 * **[Cleaning the data]()**
