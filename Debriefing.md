@@ -1,0 +1,5 @@
+## Opdracht Volkskrant
+
+Tijdens dit blok werken we met de Volkskrant om een interactieve datavisualisatie te maken. Wij hebben 37 datasets gekregen rond het onderwerp parkeerplaatsen. Deze datasets zullen wij nog moeten opschonen voordat we deze kunnen gebruiken door middel van functional patterns. Het doel is om een interessant onderwerp te vinden in deze datasets en dit te verwerken in een interactieve datavisualisatie. We zullen deze datavisualisatie uitwerken in D3 in combinatie met een JS framework.
+
+De datavisualisatie zou de basis moeten zijn voor een onderwerp waar de Volkskrant een artikel over zou kunnen schrijven. De vraag die de Volkrant wil dat wij beantwoorden met de data is: "Hoe gaan gemeenten in Nederland om met het parkeren van een auto in de stad in vergelijking met dorpen?". Binnen deze brede vraag kunnen wij zelf een subonderwerp kiezen waar onze interesse ligt.
