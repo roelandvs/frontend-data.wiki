@@ -75,3 +75,5 @@ Dit begrip begrijp ik niet volledig aangezien ik wel objecten aanpas in mijn cod
 
 ### Side effects
 Zoals ik ook bij het kopje pure functions heb uitgelegd gebeurd het transformeren en cleanen van de data allemaal binnen de functies en wordt dit alleen gedaan met de data waarmee de functie aangeroepen wordt.
+
+https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0#:~:text=Functional%20programming%20(often%20abbreviated%20FP,state%20flows%20through%20pure%20functions.
