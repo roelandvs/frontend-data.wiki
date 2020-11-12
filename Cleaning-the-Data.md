@@ -65,7 +65,7 @@ function filterEntries(RDWArray, columnNames) {
 <br>
 
 ## Stap 2: Merge de 2 objecten
-
+Bij de tweede stap merge ik de twee gefilterde datasets. In `let locationItem` vergelijk ik of de areaid van beide datasets matchen, en als dat het geval is dan merge ik ze met elkaar. Aan het einde van de map functie plaats ik nog een filter aangezien de items die niet matchen undefined returnen. 
 
 ```js
 function mergeObjects(dataset) {
@@ -81,4 +81,13 @@ function mergeObjects(dataset) {
         }
     }).filter(entry => entry !== undefined);
 };
+```
+```js
+//dataset
+{
+    areageometryastext: "POINT (4.534210677 51.921013802)"
+    areaid: "599_KRZM"
+    capacity: "1700"
+    disabledaccess: "0"
+}
 ```
