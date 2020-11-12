@@ -1,6 +1,7 @@
 Ik heb console.save gebruikt om de opgehaalde data van de API op te slaan als json. Ik had geleerd dat als je een bepaald javascript bestand opslaat als snippet in Google Chrome dan kun je via console.save json exporteren. 
 
 De code:
+
 [Bron](https://coderwall.com/p/prhwzg/add-console-save-to-chrome)
 ```js
 (function(console){
