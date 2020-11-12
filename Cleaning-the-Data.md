@@ -135,6 +135,7 @@ function mergeGeoData(RDWdataset, geoDataset) {
 };
 ```
 ```js
+//dataset
 {
     areageometryastext: "POINT (4.534210677 51.921013802)"
     areaid: "599_KRZM"
@@ -165,4 +166,45 @@ function mergeGeoData(RDWdataset, geoDataset) {
         }
 }
 
+```
+
+<br>
+
+## Stap 5: Filtering the dataset
+Ik wilde het object met de data nog transformeren aangezien er erg veel nutteloze informatie in staat, en er informatie in genest zit. De plaatsnaam in de dataset had vaak een andere `key` naam. Deze wordt hier opgeslagen in `city` zodat ik dit variabel kan gebruiken bij het transformeren. Vervolgens wordt `cleanObject` gemaakt met alle data die ik wil netjes geordend, en dit wordt gereturnt. Verder filter ik nog na de `.map` functie om er voor te zorgen dat ik alleen de parkeerplaatsen over heb die toegankelijk zijn met een rolstoel.
+
+```js
+function filterAllEntries(dataset) {
+    return dataset.map(item => {
+        let city;
+
+        if(item.cityInfo.town) {
+            city = item.cityInfo.town;
+        } else if(item.cityInfo.village) {
+            city = item.cityInfo.village;
+        } else {
+            city = item.cityInfo.city;
+        }
+
+        let cleanObject = {
+            city: city,
+            disabledaccess: item.disabledaccess,
+            capacity: +item.capacity,
+            postcode: item.cityInfo.postcode,
+            state: item.cityInfo.state,
+        };
+
+        return cleanObject;
+    }).filter(item => item.disabledaccess == 1 && item.capacity != 0);
+};
+```
+```js
+//dataset
+{
+    capacity: 190
+    city: "Rijssen"
+    disabledaccess: "1"
+    postcode: "7461 LA"
+    state: "Overijssel"
+}
 ```
