@@ -7,13 +7,12 @@
 * **[Gebruikte data](https://github.com/roelandvs/frontend-data/wiki/Gebruikte-Data)**
 * **[Functional Programming](https://github.com/roelandvs/frontend-data/wiki/Functional-Programming)**
 * **[Cleaning the data](https://github.com/roelandvs/frontend-data/wiki/Cleaning-the-Data)**
-* **[Update Pattern (Coming soon)]()**
+* **[Update Pattern]()**
 
 ## Leerpunten
 * **[OpenCage Geocoding API](https://github.com/roelandvs/frontend-data/wiki/OpenCage-Geocoding-API)**
 * **[console.save](https://github.com/roelandvs/frontend-data/wiki/console.save)**
 * **[Verbetering JS kennis](https://github.com/roelandvs/frontend-data/wiki/Verbetering-JS-kennis)**
-* **[D3 kennis (Coming soon)]()**
 
 ## Onderzoek
 * **[Map, Filter, Reduce](https://github.com/roelandvs/frontend-data/wiki/Function-Research)**
