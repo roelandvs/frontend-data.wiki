@@ -1,5 +1,7 @@
 ## Wat is update
-Een complete update cycle wordt een data join genoemd. Een data join geeft je de mogelijkheid om data in UI toe te voegen, te updaten en te verwijderen. Met join kun je er voor zorgen dat de elementen van in de DOM een relatie houden met de data die je update. In D3 kun je ook de `join()` functie gebruiken die `enter`, `update` en `exit` allemaal in een uitvoert. (Als voorbeeld van mijn statische D3 visualisatie heb ik [currans video](https://www.youtube.com/watch?v=NlBt-7PuaLk&ab_channel=CurranKelleher) gebruikt.
+Een complete update cycle wordt een data join genoemd. Een data join geeft je de mogelijkheid om data in UI toe te voegen, te updaten en te verwijderen. Met join kun je er voor zorgen dat de elementen van in de DOM een relatie houden met de data die je update. In D3 kun je ook de `join()` functie gebruiken die `enter`, `update` en `exit` allemaal in een uitvoert. 
+
+(Als voorbeeld van mijn statische D3 visualisatie heb ik [currans video](https://www.youtube.com/watch?v=NlBt-7PuaLk&ab_channel=CurranKelleher) gebruikt).
 
 ## Mijn toepassing van een update pattern
 Ik gebruik D3 in een Vue project, maar het updaten van de data en de DOM wordt uitgevoerd door D3. In 
