@@ -110,4 +110,4 @@ mounted() {
 }
 ```
 
-Verder staat er nog meer code in de `update()` functie om interactie toe te voegen aan de datavisualisatie door middel van een tooltip. Dit staat op een andere wiki pagina: [hier]()
+Verder staat er nog meer code in de `update()` functie om interactie toe te voegen aan de datavisualisatie door middel van een tooltip. Dit staat op een andere wiki pagina: [hier](https://github.com/roelandvs/frontend-data/wiki/Interactie-in-D3)
